@@ -4,4 +4,7 @@
     <string name="desc_sevilla">
         Sevilla Fútbol Club, commonly known as Sevilla FC, is a professional football club based in Seville, Andalusia, Spain. Founded in 1890, the club competes in La Liga, the top tier of Spanish football. Sevilla has won numerous national and European titles, including multiple UEFA Europa League trophies. The team plays its home matches at the Ramón Sánchez-Pizjuán Stadium.
     </string>
+    <string name="club_history">Club History</string>
+    <string name="head_coach">Head Coach</string>
+    <string name="team_squad">Team Squad</string>
 </resources>
