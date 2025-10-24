@@ -1,4 +1,7 @@
 # Praktikum Pemrograman Mobile - Responsi 1
+⚠️ **Peringatan:**  
+Target SDK di `build.gradle` disarankan **diganti dari 35 menjadi 36**.  
+> Catatan: Android Studio versi lama dan memori terbatas mungkin menyulitkan update ke versi terbaru.
 
 ## Identitas Mahasiswa
 
@@ -15,7 +18,7 @@
 
 ![Demo Aplikasi](demo-sevilla-fc.gif)
 
-*Catatan: Apabila loading video terlalu lama, video demo dapat dilihat langsung di file demo-sevilla-fc.gif*
+*Catatan: Apabila load video terlalu lama, video demo dapat dilihat langsung di file demo-sevilla-fc.gif*
 
 ---
 
