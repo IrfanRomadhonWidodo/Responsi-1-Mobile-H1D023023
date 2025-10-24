@@ -2,7 +2,6 @@
 
 ## Identitas Mahasiswa
 
-| Attribute | Keterangan |
 |-----------|------------|
 | Nama | Irfan Romadhon Widodo |
 | NIM | H1D023023 |
@@ -193,17 +192,17 @@ Headers:
 
 ## Screenshot Aplikasi
 
-### Main Menu
-![Main Menu](screenshot-main.jpg)
-
-### Head Coach
-![Head Coach](screenshot-coach.jpg)
-
-### Team Squad
-![Team Squad](screenshot-squad.jpg)
-
-### Player Detail
-![Player Detail](screenshot-detail.jpg)
+### Main Menu & Head Coach
+<table>
+<tr>
+<td><img src="screenshot-main.jpg" alt="Main Menu" width="250"></td>
+<td><img src="screenshot-coach.jpg" alt="Head Coach" width="250"></td>
+</tr>
+<tr>
+<td><img src="screenshot-squad.jpg" alt="Team Squad" width="250"></td>
+<td><img src="screenshot-detail.jpg" alt="Player Detail" width="250"></td>
+</tr>
+</table>
 
 ---
 
