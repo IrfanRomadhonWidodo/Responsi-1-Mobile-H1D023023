@@ -16,9 +16,9 @@ Target SDK di `build.gradle` disarankan **diganti dari 35 menjadi 36**.
 
 ## Video Demo Aplikasi
 
-![Demo Aplikasi](demo-sevilla-fc.gif)
+![Demo Aplikasi](demo-sevilla.gif)
 
-*Catatan: Apabila load video terlalu lama, video demo dapat dilihat langsung di file demo-sevilla-fc.gif*
+*Catatan: Apabila load video terlalu lama, video demo dapat dilihat langsung di file demo-sevilla.gif*
 
 ---
 
