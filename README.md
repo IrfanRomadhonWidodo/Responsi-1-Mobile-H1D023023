@@ -2,10 +2,12 @@
 
 ## Identitas Mahasiswa
 
-| Nama | Irfan Romadhon Widodo |
-| NIM | H1D023023 |
-| Shift Asal | Shift D |
-| Shift Baru | Shift F |
+| Keterangan   | Data                  |
+|-------------|----------------------|
+| Nama        | Irfan Romadhon Widodo |
+| NIM         | H1D023023            |
+| Shift Asal  | Shift D              |
+| Shift Baru  | Shift F              |
 
 ---
 
