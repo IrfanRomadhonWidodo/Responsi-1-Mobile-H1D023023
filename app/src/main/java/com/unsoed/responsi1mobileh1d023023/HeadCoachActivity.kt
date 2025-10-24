@@ -69,6 +69,6 @@ class HeadCoachActivity : AppCompatActivity() {
 
     companion object {
         // ID for Sevilla FC from football-data.org API
-        private const val SEVILLA_TEAM_ID = 559  // Perbaiki ID tim menjadi 559
+        private const val SEVILLA_TEAM_ID = 559
     }
 }

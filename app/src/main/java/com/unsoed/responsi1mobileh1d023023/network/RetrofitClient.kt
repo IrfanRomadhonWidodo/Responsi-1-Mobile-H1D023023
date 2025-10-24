@@ -21,9 +21,9 @@ object RetrofitClient {
                     .build()
                 chain.proceed(request)
             }
-            .connectTimeout(30, TimeUnit.SECONDS)  // Tambahkan timeout
-            .readTimeout(30, TimeUnit.SECONDS)     // Tambahkan timeout
-            .writeTimeout(30, TimeUnit.SECONDS)    // Tambahkan timeout
+            .connectTimeout(30, TimeUnit.SECONDS)
+            .readTimeout(30, TimeUnit.SECONDS)
+            .writeTimeout(30, TimeUnit.SECONDS)
             .build()
 
         val retrofit = Retrofit.Builder()

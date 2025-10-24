@@ -12,8 +12,8 @@ import retrofit2.Callback
 import retrofit2.Response
 
 class TeamSquadViewModel : ViewModel() {
-    private val _players = MutableLiveData<List<Player>?>()  // Ubah menjadi nullable
-    val players: LiveData<List<Player>?> = _players      // Ubah menjadi nullable
+    private val _players = MutableLiveData<List<Player>?>()
+    val players: LiveData<List<Player>?> = _players
 
     private val _isLoading = MutableLiveData<Boolean>()
     val isLoading: LiveData<Boolean> = _isLoading
@@ -38,7 +38,7 @@ class TeamSquadViewModel : ViewModel() {
                     Log.d("TeamSquadViewModel", "Response body: $teamResponse")
 
                     if (teamResponse?.squad != null) {
-                        _players.value = teamResponse.squad  // Sekarang aman karena nullable
+                        _players.value = teamResponse.squad
                     } else {
                         Log.e("TeamSquadViewModel", "Squad data is null")
                         _players.value = null

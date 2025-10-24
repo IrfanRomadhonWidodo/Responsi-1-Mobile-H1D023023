@@ -10,7 +10,7 @@ import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import com.unsoed.responsi1mobileh1d023023.databinding.ActivityMainBinding
 
-// Pastikan View Binding diaktifkan di build.gradle
+
 class MainActivity : AppCompatActivity() {
 
     private lateinit var binding: ActivityMainBinding
@@ -35,19 +35,19 @@ class MainActivity : AppCompatActivity() {
     private fun initLayout() {
         // Mengatur Menu 1: Club History
         binding.menuClubHistory.let {
-            it.imgIcon.setImageResource(R.drawable.ic_ball) // Ganti dengan ikon bola yang sesuai
-            it.tvLayout.text = "Club History" // Ganti dengan String resource yang sesuai
+            it.imgIcon.setImageResource(R.drawable.ic_ball)
+            it.tvLayout.text = "Club History"
         }
 
         // Mengatur Menu 2: Head Coach
         binding.menuHeadCoach.let {
-            it.imgIcon.setImageResource(R.drawable.ic_coach) // Ganti dengan ikon coach yang sesuai
+            it.imgIcon.setImageResource(R.drawable.ic_coach)
             it.tvLayout.text = "Head Coach"
         }
 
         // Mengatur Menu 3: Team Squad
         binding.menuTeamSquad.let {
-            it.imgIcon.setImageResource(R.drawable.ic_squad) // Ganti dengan ikon squad yang sesuai
+            it.imgIcon.setImageResource(R.drawable.ic_squad)
             it.tvLayout.text = "Team Squad"
         }
     }

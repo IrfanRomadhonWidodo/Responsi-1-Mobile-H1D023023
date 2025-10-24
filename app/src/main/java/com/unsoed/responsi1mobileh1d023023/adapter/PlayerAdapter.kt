@@ -68,13 +68,11 @@ class PlayerAdapter(private val context: Context, players: List<Player>) :
 
             // Set click listener
             itemView.setOnClickListener {
-                // Show player detail dialog/fragment
                 showPlayerDetail(player)
             }
         }
 
         private fun showPlayerDetail(player: Player) {
-            // This will be implemented in the Activity
             if (context is TeamSquadActivity) {
                 context.showPlayerDetail(player)
             }

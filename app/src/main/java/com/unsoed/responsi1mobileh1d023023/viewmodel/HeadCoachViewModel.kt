@@ -12,8 +12,8 @@ import retrofit2.Callback
 import retrofit2.Response
 
 class HeadCoachViewModel : ViewModel() {
-    private val _coach = MutableLiveData<Coach?>()  // Ubah menjadi nullable
-    val coach: LiveData<Coach?> = _coach         // Ubah menjadi nullable
+    private val _coach = MutableLiveData<Coach?>()
+    val coach: LiveData<Coach?> = _coach
 
     private val _isLoading = MutableLiveData<Boolean>()
     val isLoading: LiveData<Boolean> = _isLoading
@@ -38,7 +38,7 @@ class HeadCoachViewModel : ViewModel() {
                     Log.d("HeadCoachViewModel", "Response body: $teamResponse")
 
                     if (teamResponse?.coach != null) {
-                        _coach.value = teamResponse.coach  // Sekarang aman karena nullable
+                        _coach.value = teamResponse.coach
                     } else {
                         Log.e("HeadCoachViewModel", "Coach data is null")
                         _errorMessage.value = "Coach data not found"
