@@ -1,5 +1,7 @@
+//MainActivity.kt
 package com.unsoed.responsi1mobileh1d023023
 
+import android.content.Intent
 import android.os.Bundle
 import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
@@ -53,8 +55,8 @@ class MainActivity : AppCompatActivity() {
     private fun initListener() {
         // Listener untuk Club History
         binding.menuClubHistory.root.setOnClickListener {
-            Toast.makeText(this, "Membuka Club History", Toast.LENGTH_SHORT).show()
-            // Tambahkan navigasi Intent di sini
+            val intent = Intent(this, ClubHistoryActivity::class.java)
+            startActivity(intent)
         }
 
         // Listener untuk Head Coach
