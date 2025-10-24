@@ -4,4 +4,6 @@
     <color name="white">#FFFFFFFF</color>
     <color name="colorPrimary">#C00000</color>
     <color name="colorSecondary">#FFFFFF</color>
+    <color name="custom_red">#C8102E</color>
+
 </resources>

@@ -55,19 +55,21 @@ class MainActivity : AppCompatActivity() {
     private fun initListener() {
         // Listener untuk Club History
         binding.menuClubHistory.root.setOnClickListener {
+            Toast.makeText(this, "Open Club History", Toast.LENGTH_SHORT).show()
             val intent = Intent(this, ClubHistoryActivity::class.java)
             startActivity(intent)
         }
 
         // Listener untuk Head Coach
         binding.menuHeadCoach.root.setOnClickListener {
-            Toast.makeText(this, "Membuka Head Coach", Toast.LENGTH_SHORT).show()
-            // Tambahkan navigasi Intent di sini
+            Toast.makeText(this, "Open Head Coach", Toast.LENGTH_SHORT).show()
+            val intent = Intent(this, HeadCoachActivity::class.java)
+            startActivity(intent)
         }
 
         // Listener untuk Team Squad
         binding.menuTeamSquad.root.setOnClickListener {
-            Toast.makeText(this, "Membuka Team Squad", Toast.LENGTH_SHORT).show()
+            Toast.makeText(this, "Open Team Squad", Toast.LENGTH_SHORT).show()
             // Tambahkan navigasi Intent di sini
         }
     }
