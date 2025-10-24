@@ -2,7 +2,6 @@
 
 ## Identitas Mahasiswa
 
-|-----------|------------|
 | Nama | Irfan Romadhon Widodo |
 | NIM | H1D023023 |
 | Shift Asal | Shift D |
@@ -192,7 +191,6 @@ Headers:
 
 ## Screenshot Aplikasi
 
-### Main Menu & Head Coach
 <table>
 <tr>
 <td><img src="screenshot-main.jpg" alt="Main Menu" width="250"></td>
