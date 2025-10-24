@@ -1,10 +1,10 @@
-//RetrofitClient.kt
 package com.unsoed.responsi1mobileh1d023023.network
 
 import okhttp3.OkHttpClient
 import okhttp3.logging.HttpLoggingInterceptor
 import retrofit2.Retrofit
 import retrofit2.converter.gson.GsonConverterFactory
+import java.util.concurrent.TimeUnit
 
 object RetrofitClient {
     private const val BASE_URL = "https://api.football-data.org/"
@@ -21,6 +21,9 @@ object RetrofitClient {
                     .build()
                 chain.proceed(request)
             }
+            .connectTimeout(30, TimeUnit.SECONDS)  // Tambahkan timeout
+            .readTimeout(30, TimeUnit.SECONDS)     // Tambahkan timeout
+            .writeTimeout(30, TimeUnit.SECONDS)    // Tambahkan timeout
             .build()
 
         val retrofit = Retrofit.Builder()

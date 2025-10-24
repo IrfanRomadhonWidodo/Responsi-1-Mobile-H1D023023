@@ -5,5 +5,8 @@ import com.google.gson.annotations.SerializedName
 
 data class TeamResponse(
     @SerializedName("coach")
-    val coach: Coach? = null
+    val coach: Coach? = null,
+
+    @SerializedName("squad")
+    val squad: List<Player>? = null
 )

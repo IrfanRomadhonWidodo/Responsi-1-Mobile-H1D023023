@@ -70,7 +70,8 @@ class MainActivity : AppCompatActivity() {
         // Listener untuk Team Squad
         binding.menuTeamSquad.root.setOnClickListener {
             Toast.makeText(this, "Open Team Squad", Toast.LENGTH_SHORT).show()
-            // Tambahkan navigasi Intent di sini
+            val intent = Intent(this, TeamSquadActivity::class.java)
+            startActivity(intent)
         }
     }
 }
